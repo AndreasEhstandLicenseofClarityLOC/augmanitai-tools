@@ -37,7 +37,7 @@
 **§18 Commercial Use** is NOT permitted (NonCommercial; CC BY-NC-ND 4.0).
 **§19 Derivatives** are NOT permitted (NoDerivatives; CC BY-NC-ND 4.0).
 **§20 No Offer.** This is not an offer of goods or services.
-**§21 No Commercial Product.** This is research documentation, not a commercial product.
+**§21 Research documentation.** This repository documents the research.
 **§22 No Professional Service.** No professional service is being marketed or rendered.
 
 ---
