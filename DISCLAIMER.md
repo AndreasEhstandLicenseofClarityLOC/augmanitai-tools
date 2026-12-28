@@ -26,7 +26,7 @@
 **§12 AI Assistance Disclosure.** AI assistance (large language models) was used in drafting; all content was reviewed, validated, and curated by the author. Full disclosure: `AI_DISCLOSURE.md`.
 **§13 Author Review.** Final content review by Andreas Ehstand (ORCID 0009-0006-3773-7796).
 **§14 Age Restriction.** Recommended audience 18+ given research-document complexity.
-**§15 Independent Academic Project.** No external funding, no sponsorship, no commissioned research; non-peer-reviewed working-paper status.
+**§15 Independent Academic Project.** No external funding, no sponsorship, no commissioned research; working-paper format.
 
 ---
 
